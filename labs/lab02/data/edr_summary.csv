@@ -1,0 +1,8 @@
+Hostname,ThreatName,Count
+SRV-DB01,CredentialDumping.Demo,1
+SRV-DB01,Ransomware.Demo,1
+SRV-WEB01,Trojan.Demo,1
+SRV-WEB01,WebShell.Demo,1
+WS-002,SuspiciousPowerShell,2
+WS-002,Trojan.Demo,1
+WS-005,CredentialDumping.Demo,1
