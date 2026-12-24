@@ -1,0 +1,166 @@
+[
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "success",
+    "timestamp": "2026-12-24 00:59:01",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "failure",
+    "timestamp": "2026-12-24 00:59:01",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "ghost",
+    "result": "failure",
+    "timestamp": "2026-12-24 00:59:01",
+    "args": [
+      "ghost"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "alice",
+    "result": "failure",
+    "timestamp": "2026-12-24 00:59:01",
+    "args": [
+      "alice"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "success",
+    "timestamp": "2026-12-24 01:00:08",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:08",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "ghost",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:08",
+    "args": [
+      "ghost"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "alice",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:08",
+    "args": [
+      "alice"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "success",
+    "timestamp": "2026-12-24 01:00:56",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "dmytro",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:56",
+    "args": [
+      "dmytro"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "ghost",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:56",
+    "args": [
+      "ghost"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "alice",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:00:56",
+    "args": [
+      "alice"
+    ],
+    "kwargs": []
+  },
+  {
+    "event": "login",
+    "user": "max_kb",
+    "result": "success",
+    "timestamp": "2026-12-24 01:12:08",
+    "args": [
+      "max_kb",
+      "Qwerty_SuperPass99!"
+    ],
+    "kwargs": {}
+  },
+  {
+    "event": "login",
+    "user": "max_kb",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:12:08",
+    "args": [
+      "max_kb",
+      "WrongPass_12345678"
+    ],
+    "kwargs": {}
+  },
+  {
+    "event": "login",
+    "user": "nobody",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:12:08",
+    "args": [
+      "nobody",
+      "SomePass_12345678"
+    ],
+    "kwargs": {}
+  },
+  {
+    "event": "login",
+    "user": "olena_s",
+    "result": "failure",
+    "timestamp": "2026-12-24 01:12:08",
+    "args": [
+      "olena_s",
+      "12345"
+    ],
+    "kwargs": {}
+  }
+]
